@@ -6,7 +6,7 @@ Jedes Konzept erreicht das über einen **anderen Mechanismus** (Material, Medium
 ## Konstanten (gelten für alle 10)
 
 - Schwarzer, dicker Hufeisen-Schnauzer (Form aus 1.0), schwarze gerade Brauen
-- Lockiger schwarzer Mullet, schaut unter der Hutkrempe hinten und an den Seiten raus
+- Lockiger schwarzer Mullet mit Taper-Fade ums Ohr (Referenz: `referenz/frisur_mullet.png`): oben lose, definierte Locken, hinten Locken bis zum Kragen. Unter der Hutkrempe sieht man seitlich den Fade und hinten die Locken
 - Fedora mit breiter Krempe in gebranntem Orange, Hutband im gold-cremefarbenen Ornament von 1.0, **ohne Feder**
 - Gold-Pilotenbrille mit kupfer-orange verspiegelten Gläsern
 - Goldene Uhr mit schwarzem Zifferblatt, goldener Siegelring

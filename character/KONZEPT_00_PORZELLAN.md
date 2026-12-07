@@ -31,7 +31,7 @@ Für Estefanio heißt das:
 - **Kopf = glatte, weiße Porzellan-Skulptur eines Männergesichts.** Sie ist kein runder Reddit-Kopf mehr, aber auch kein echtes Gesicht: hohe Wangenknochen, kantiges Kinn, gerade Nase, angedeutete geschlossene Lippen, leicht stilisiert wie eine Büste oder ein Schachfigur-König.
 - **Das Weiß bleibt.** Der weiße Kopf war das Markenzeichen von 1.0 und wird jetzt zu Porzellan. Jeder, der den alten Estefanio kennt, erkennt ihn sofort wieder.
 - **Schnauzer & Augenbrauen bleiben, als schwarzer Lack auf dem Porzellan.** Gleiche Form wie bei 1.0 (der breite, nach unten gezogene Hufeisen-Schnauzer, die geraden, grimmigen Brauen), nur jetzt plastisch, leicht erhaben, glänzend schwarz.
-- **Haare:** lockiger Mullet, als glänzend schwarz lackierte Skulptur (passend zu Schnauzer und Brauen). Kurze Locken oben und seitlich, längere Locken bis in den Nacken. Schaut unter der Fedora-Krempe hinten und seitlich heraus.
+- **Haare:** lockiger Mullet mit Taper-Fade (Referenz: `referenz/frisur_mullet.png`), als glänzend schwarz lackierte Skulptur, passend zu Schnauzer und Brauen. Oben volle, lose, definierte Locken; hinten fallen die Locken bis über den Nacken zum Kragen. Rund ums Ohr ist der Fade: Die Lack-Locken laufen in glattes Porzellan aus, das Ohr ist frei. Unter der Fedora sieht man hinten die Locken und seitlich den Fade.
 - **Gold-Intarsie:** an Schläfe und Kieferlinie läuft eine feine Gold-Ornamentlinie im Muster des alten Hutbands, wie eine Kintsugi-Reparatur. Erzählt: *Der Mann ist schon mal zerbrochen und hat sich mit Gold wieder zusammengesetzt.* (Das ist der Übergang von 1.0 zu 2.0, ohne dass man es erklären muss.)
 - **Kein Hautkontakt sichtbar.** Der Porzellankopf geht nahtlos in einen Porzellanhals über, der unter dem Kragen verschwindet. Hände stecken immer in Handschuhen. Dadurch kippt er nie in "echter Mensch mit Maske", sondern bleibt Figur.
 
@@ -51,7 +51,7 @@ Warum das passt:
 1. Weißer Porzellankopf (seidenmatt, leichter Glanz auf Wangen/Nase), menschliche, leicht stilisierte Gesichtsform
 2. Schwarz lackierter Hufeisen-Schnauzer (Form von 1.0)
 3. Schwarz lackierte, gerade, leicht zusammengezogene Augenbrauen
-4. Schwarz lackierter, lockiger Mullet (Skulptur), sichtbar unter der Hutkrempe
+4. Schwarz lackierter, lockiger Mullet mit Taper-Fade ums Ohr (Skulptur), Locken hinten bis zum Kragen, sichtbar unter der Hutkrempe
 5. Feine Gold-Ornamentlinie an der linken Schläfe bis zum Kiefer
 6. Gold-Pilotenbrille mit kupfer-orange verspiegelten Gläsern (immer auf, oder sichtbar am Hemd eingehängt)
 
@@ -214,8 +214,11 @@ THE PORCELAIN HEAD
   on the porcelain.
 - Mustache: a thick, bold black horseshoe mustache whose ends drop down past the corners of the mouth,
   made of glossy black lacquer, raised in relief on the porcelain.
-- Hair: a curly mullet, sculpted in glossy black lacquer: short tight curls on the sides and longer curls
-  falling to the nape of the neck. The curls are clearly visible below the hat brim at the sides and back.
+- Hair: a modern curly mullet with a taper fade, sculpted in glossy black lacquer like defined wet-look
+  curls. Loose, voluminous curls on top; at the back the curls grow longer and fall over the nape down to
+  the shirt collar. Around the ears the hair is a short taper fade: the lacquer curls blend into smooth,
+  bare porcelain, the porcelain ears fully visible. Below the hat brim the faded sides and the long curls
+  at the back are clearly visible.
 - Gold line: one fine gold inlay line runs from the left temple down to the jawline like a kintsugi
   repair, with a delicate filigree scroll pattern along it.
 - Sunglasses: gold-framed aviator sunglasses with copper-orange mirrored lenses, sitting naturally on the
@@ -255,5 +258,6 @@ extra or deformed fingers.
 **Tipps für ChatGPT:**
 - Wenn der Kopf zu groß wird: „Make the head smaller, realistic adult male proportions.“
 - Wenn das Porzellan wie Plastik aussieht: „Make the porcelain more satin-matte, like unglazed bisque with a very light sheen.“
-- Wenn der Mullet fehlt: „Show more of the black lacquer curls below the hat brim at the back and sides.“
+- Wenn der Mullet fehlt: „Show more of the black lacquer curls below the hat brim at the back, falling to the collar, with a taper fade around the ears.“
+- Frisur-Referenz (`referenz/frisur_mullet.png`) kann zusätzlich angehängt werden, mit dem Satz: „Use the second image only as reference for the haircut shape, translated into black lacquer on porcelain.“
 - Ist das Bild gut, im selben Chat weitermachen: „Same character, same outfit, now a 3/4 view from the left.“ So bleibt er konsistent.
