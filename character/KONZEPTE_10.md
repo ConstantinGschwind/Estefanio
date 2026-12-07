@@ -6,13 +6,13 @@ Jedes Konzept erreicht das über einen **anderen Mechanismus** (Material, Medium
 ## Konstanten (gelten für alle 10)
 
 - Schwarzer, dicker Hufeisen-Schnauzer (Form aus 1.0), schwarze gerade Brauen
-- Lockiger schwarzer Mullet mit Taper-Fade ums Ohr (Referenz: `referenz/frisur_mullet.png`): oben lose, definierte Locken, hinten Locken bis zum Kragen. Unter der Hutkrempe sieht man seitlich den Fade und hinten die Locken
-- Fedora mit breiter Krempe in gebranntem Orange, Hutband im gold-cremefarbenen Ornament von 1.0, **ohne Feder**
-- Gold-Pilotenbrille mit kupfer-orange verspiegelten Gläsern
+- Lockiger schwarzer Mullet mit Taper-Fade ums Ohr (Referenz: `referenz/frisur_mullet.png`): oben lose, definierte Locken, hinten Locken bis zum Kragen. **Kein Hut mehr**, die Frisur ist immer sichtbar
+- Dunkelblauer Nadelstreifen-Dreiteiler, Maßanfertigung (10k €+), passende braune Schuhe
+- Sonnenbrille im Cartier-Stil (randlos, Gold-Details, Horn-Bügel)
 - Goldene Uhr mit schwarzem Zifferblatt, goldener Siegelring
-- Farben: Terrakotta/gebranntes Orange, Creme, Tabak, Gold, Schwarz
+- Farben: Marineblau, Weiß/Hellblau, Dunkelbraun/Cognac, Gold, Schwarz. **Kein Orange mehr**
 - Er ist Verkäufer: Handy, Laptop, Pakete, Deals. Immer unterwegs, nie im Büro
-- Gestrichen: Feder, Dollar-Kette, Samt-Pimp-Anzug
+- Gestrichen: Feder, Dollar-Kette, Samt-Pimp-Anzug, Hut, orange Kleidung
 
 ---
 
@@ -39,7 +39,7 @@ Jedes Konzept erreicht das über einen **anderen Mechanismus** (Material, Medium
 - **Risiko:** Wirkt weniger wie „echter Mensch“, eher wie Kunst. Videos sind schwieriger.
 
 ## 4. El Billete – der Mann auf dem Geldschein
-**Mechanismus:** Er ist gezeichnet wie das Porträt auf einer Banknote: Kupferstich-Linien, Guilloche-Muster, einfarbig in Tabak oder Terrakotta. Als bewegte Gravur steht er in echten Fotos und Videos.
+**Mechanismus:** Er ist gezeichnet wie das Porträt auf einer Banknote: Kupferstich-Linien, Guilloche-Muster, einfarbig in Marineblau oder Tabak. Als bewegte Gravur steht er in echten Fotos und Videos.
 - **Geld:** Er *ist* das Geld, buchstäblicher geht es nicht.
 - **Außerhalb des Systems:** Er druckt sein eigenes Geld.
 - **Wiedererkennung:** extrem stark als Logo, Profilbild und Merch (eigene „Estefanio-Scheine“ als Giveaway).
@@ -60,10 +60,12 @@ Jedes Konzept erreicht das über einen **anderen Mechanismus** (Material, Medium
 - **Risiko:** Ohne Balken ist es einfach ein Mann. Der Balken muss in **jedem** Bild sitzen.
 
 ## 7. La Sombra – der Schatten unter der Krempe
-**Mechanismus:** Er ist ein echter Mensch, aber das Gesicht liegt **immer** im tiefen Schatten der Fedora. Licht fällt nur auf Schnauzer und Brillengläser, die orange aufblitzen. Er ist Film-Noir-Figur, kein Mensch.
+> ⚠️ Seit der Entscheidung „kein Hut“ nur noch eingeschränkt möglich: Der Schatten müsste dann aus dem Raumlicht kommen (Gegenlicht, Treppenhaus, Autoinnenraum).
+
+**Mechanismus:** Er ist ein echter Mensch, aber das Gesicht liegt **immer** im tiefen Schatten der Fedora. Licht fällt nur auf Schnauzer und Brillengläser, die golden aufblitzen. Er ist Film-Noir-Figur, kein Mensch.
 - **Mafia:** klassischster Paten-Look überhaupt.
 - **Mode:** Der Hut wird zur Hauptfigur, die Kleidung trägt die Persönlichkeit.
-- **Wiedererkennung:** Silhouette aus Fedora, Mullet, Schultern und zwei orangen Lichtpunkten.
+- **Wiedererkennung:** Silhouette aus Fedora, Mullet, Schultern und zwei goldenen Lichtpunkten.
 - **Risiko:** Lichtsetzung ist bei KI schwer konstant zu halten. Bei Tageslicht-Szenen muss man tricksen.
 
 ## 8. El Muñeco – die Stop-Motion-Puppe
