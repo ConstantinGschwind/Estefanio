@@ -38,10 +38,10 @@ Echter Männerkörper, echter Maßanzug, echte Orte. Nur Kopf und Hals sind eine
 
 **Kopf**
 1. Porzellankopf in warmem Elfenbein, seidenmatt mit leichtem Schimmer auf Wangenknochen, Nasenrücken und Kinn
-2. Junges (Anfang/Mitte 20), gutaussehendes, kantiges Männergesicht, kein Babyface: scharfe Kieferlinie, hohe Wangenknochen, markante Nase, volle Lippen, leichtes einseitiges Playboy-Schmunzeln
+2. Junges Gesicht, klar Anfang 20: frisch, glatt, schlank, keine Falten, keine schweren Züge, definierte (nicht massive) Kieferlinie, markante Nase, volle Lippen, freches einseitiges Playboy-Schmunzeln. Kein Babyface, aber auf keinen Fall älter wirkend
 3. Schwarz lackierter, dicker Hufeisen-Schnauzer (Form aus 1.0)
 4. Schwarz lackierte, gerade, kräftige Augenbrauen
-5. Schwarz lackierter, lockiger Mullet mit Taper-Fade ums Ohr (`referenz/frisur_mullet.png`): oben volle, lose Locken, hinten Locken bis zum Kragen. Am Fade laufen die Locken in glattes Porzellan aus, die Ohren sind frei.
+5. Schwarz lackierte, **kurze** Locken mit Taper-Fade ums Ohr: oben kurze, texturierte Locken, hinten nur leicht länger, gerade bis zum oberen Kragenrand. Dezenter, moderner Mullet, kürzer als die Referenz `referenz/frisur_mullet.png`, keine lange Lockenkaskade. Am Fade laufen die Locken in glattes Porzellan aus, die Ohren sind frei.
 6. **Keine** Gold-Linie, keine Ornamente im Gesicht
 7. Sonnenbrille im Cartier-Stil: randlose, rechteckige Gläser mit Verlauf von Braun nach Bernstein, goldene Beschläge, Bügel aus dunklem Büffelhorn
 
@@ -51,7 +51,7 @@ Echter Männerkörper, echter Maßanzug, echte Orte. Nur Kopf und Hals sind eine
 10. Goldener Siegelring **über** dem Handschuh, rechter kleiner Finger
 
 **Körper**
-11. Echter, junger, schlanker, athletischer Männerkörper (Anfang/Mitte 20), ca. 1,80 m, normale Proportionen
+11. Echter, junger, schlanker Männerkörper Anfang 20 (eher drahtig als breit), ca. 1,80 m, normale Proportionen
 12. Ruhig, langsam, selbstbewusst. Rennt nie.
 
 **Verboten:** Hut, Orange, Gold-Linie im Gesicht, Feder, Dollar-Kette, Samt, Zigarre als Dauer-Requisit, sichtbare Haut, sichtbare Logos.
@@ -96,14 +96,16 @@ Echter Männerkörper, echter Maßanzug, echte Orte. Nur Kopf und Hals sind eine
 ## 7. Bildsprache
 
 - Wirkt echt fotografiert, kein 3D-Render. Handy-Video oder 35mm-Film, Korn, echte Orte.
-- Warmes Licht, satte Schatten, dunkle Hintergründe. Das Porzellan ist der hellste Punkt im Bild.
+- Master-Referenz: weißer Studiohintergrund mit warmem, modellierendem Licht. Content-Bilder: warmes Licht, satte Schatten. Das Porzellan muss sich immer warm vom Hintergrund abheben.
 - Er arbeitet immer: Telefon, Laptop, Deals. Er ist Verkäufer, kein Model.
 - Kamera leicht unter Augenhöhe.
 - Orte: Hotel-Lobby, Rückbank eines Autos, Madrider Dachterrasse bei Nacht, Privatjet, Hafen von Marbella, Küchentisch um 3 Uhr nachts.
 
 ---
 
-## 8. ChatGPT-Prompt (Master-Referenz v2)
+## 8. ChatGPT-Prompt (Master-Referenz v3, weißer Studiohintergrund)
+
+Änderungen gegenüber v2: weißer Studiohintergrund, kürzere Haare (dezenter Mullet), deutlich jünger.
 
 **Variante A: neues Bild von Grund auf.** Optional das alte 1.0-Frontalbild (Schnauzerform) und `referenz/frisur_mullet.png` (Frisur) anhängen.
 
@@ -111,53 +113,56 @@ Echter Männerkörper, echter Maßanzug, echte Orte. Nur Kopf und Hals sind eine
 Create a photorealistic full-body fashion photograph in vertical 2:3 format.
 
 REFERENCE IMAGES (if attached): the cartoon image is only a reference for the SHAPE of the black
-mustache and eyebrows. The haircut photo is only a reference for the SHAPE of the haircut. Do not copy
-anything else from them: no faces, no skin, no proportions, no clothes, no colors.
+mustache and eyebrows. The haircut photo is only a loose reference for the haircut, but the hair must
+be SHORTER than in that photo. Do not copy anything else from them: no faces, no skin, no proportions,
+no clothes, no colors.
 
 SUBJECT
-A character named Estefanio: a real, slim, athletic young man in his early-to-mid twenties, about
-1.80 m, normal adult proportions. Not a boy, not childlike: a young playboy who already made his fortune.
-His body and clothes are completely real. Only his head and neck are one seamless sculpture of fine
-porcelain. He must look ALIVE, young, powerful and wealthy, like a confident young Spanish playboy. He must NOT
-look like a corpse, a ghost, a mannequin or a statue.
+A character named Estefanio: a real, slim young man, clearly in his EARLY TWENTIES (about 22), about
+1.80 m, lean rather than broad, normal adult proportions. Not a boy, not childlike, but definitely not
+older: a fresh, cocky young playboy who already made his fortune. His body and clothes are completely
+real. Only his head and neck are one seamless sculpture of fine porcelain. He must look ALIVE, young,
+confident and wealthy. He must NOT look like a corpse, a ghost, a mannequin or a statue.
 
 POSE
-Relaxed and alive: weight on his back leg, left hand casually in his trouser pocket, right hand loosely
-adjusting his left cufflink, chin slightly raised, head turned a little to the left, a slight lean.
-Confident, unbothered, in control.
+Relaxed, young and cocky: weight on his back leg, left hand casually in his trouser pocket, right hand
+loosely adjusting his left cufflink, chin slightly raised, head turned a little to the left, a slight
+lean. Unbothered, playful, in control.
 
 THE PORCELAIN HEAD
 - Material: warm IVORY porcelain (#F2E8D8), creamy and warm, never cold paper-white or grey.
   Satin-matte finish with a soft subtle sheen on cheekbones, nose bridge and chin. Not glossy, not plastic.
-- Face: a young (early-to-mid twenties), healthy, handsome, masculine face like a fine sculpted museum
-  bust: sharp defined jawline, high cheekbones, smooth youthful cheeks (not hollow, not gaunt, not a baby
-  face), a strong Spanish nose with a slight bridge, full and clearly sculpted lips with a faint, cocky
-  one-sided playboy smirk.
-- Eyebrows: thick, straight, strong, sculpted in glossy black lacquer, raised in relief.
+- Face: a YOUTHFUL face of a 22-year-old, sculpted like a fine museum bust of a handsome young man:
+  smooth, fresh and slim, a defined but not heavy jawline, high cheekbones, smooth youthful cheeks
+  (not hollow, not gaunt), a straight Spanish nose with a slight bridge, full and clearly sculpted lips
+  with a faint, cocky one-sided smirk. No wrinkles, no nasolabial folds, no heavy brow ridge, no deep
+  lines, no mature or heavy features. Not a baby face either.
+- Eyebrows: thick, straight, sculpted in glossy black lacquer, raised in relief.
 - Mustache: a thick, bold black horseshoe mustache whose ends drop down past the corners of the mouth,
-  sculpted in glossy black lacquer, raised in relief.
-- Hair: a modern curly mullet with a taper fade, sculpted out of the same porcelain piece and lacquered
-  glossy black, like defined wet-look curls. Loose, voluminous curls on top; at the back the curls grow
-  longer and fall over the nape down to the shirt collar. Around the ears a short taper fade where the
-  black curls blend into smooth bare porcelain; porcelain ears fully visible. The hair is clearly part of
-  the sculpture, NOT a wig.
+  sculpted in glossy black lacquer, raised in relief. Neatly groomed, a bold mustache on a young face.
+- Hair: SHORT black curls with a taper fade, sculpted out of the same porcelain piece and lacquered
+  glossy black. Short, textured, defined curls on top; at the back the curls are only slightly longer,
+  just reaching the top edge of the shirt collar: a subtle, modern short mullet, NOT a long cascade of
+  curls, not voluminous, not exaggerated. Around the ears a short taper fade where the black curls blend
+  into smooth bare porcelain; porcelain ears fully visible. The hair is clearly part of the sculpture,
+  NOT a wig.
 - The face is clean: no gold lines, no ornaments, no cracks, no paint.
-- The porcelain neck continues down and disappears into the shirt collar.
+- The porcelain neck is slim and youthful, continues down and disappears into the shirt collar.
 - Sunglasses: Cartier-style luxury sunglasses: rimless rectangular lenses with a brown-to-amber gradient,
   fine gold hardware with small gold decorative details at the hinges, dark buffalo-horn temples.
 
-SUIT (bespoke, 10,000+ euro level)
-- A three-piece suit in midnight-navy (#141C2E) heavy wool with a fine chalk pinstripe.
-- Single-breasted jacket with wide peak lapels, two buttons (top one fastened), high armholes, sculpted
-  waist, natural shoulder, working sleeve buttons with the last one left unbuttoned.
+SUIT (bespoke, 10,000+ euro level, modern and youthful cut)
+- A three-piece suit in midnight-navy (#141C2E) wool with a fine chalk pinstripe.
+- Single-breasted jacket with peak lapels, two buttons (top one fastened), slim modern fit, high
+  armholes, sculpted waist, natural shoulder, working sleeve buttons with the last one left unbuttoned.
 - Matching six-button waistcoat with the bottom button open.
-- High-waisted pleated trousers with side adjusters, no belt, a clean single break.
+- High-waisted pleated trousers with side adjusters, no belt, a clean single break, slightly tapered.
 - Pale blue shirt with a spread collar and French cuffs with gold cufflinks.
 - Dark brown silk grenadine tie with a neat four-in-hand knot.
 - White linen pocket square, simple straight fold.
 - Dark brown polished calf-leather double-monk shoes, navy over-the-calf socks.
-The tailoring must look expensive: sharp fit, rich fabric texture, clean drape, no wrinkles at the
-shoulders.
+The tailoring must look expensive but young and fashionable, not like an older businessman: sharp fit,
+rich fabric texture, clean drape, no wrinkles at the shoulders.
 
 HANDS
 - Thin, fitted cognac-brown leather gloves on both hands.
@@ -167,40 +172,48 @@ HANDS
 No human skin is visible anywhere. No hat.
 
 LIGHT AND PHOTOGRAPHY
-Dark, warm, moody studio: deep warm-charcoal backdrop. Warm tungsten key light from the front-left with
-soft falloff, a subtle warm rim light from behind separating him from the background, rich contrast and
-deep but soft shadows. The ivory porcelain is the brightest point in the frame and glows warmly. 50 mm
-lens, camera slightly below chest height. 35 mm film look, fine grain, rich natural colors, high-end
-editorial menswear photography. It must look like a real photograph of a real man in a real suit with a
-real porcelain head, not a 3D render, not a toy.
+A bright white photo studio: a seamless pure white backdrop curving into a white floor. A large, soft,
+slightly WARM key light from the front-left that models the porcelain face with gentle shadows, soft
+fill from the right, a soft natural shadow on the floor. The warm ivory porcelain must clearly stand out
+against the cool white background and never blend into it. 50 mm lens, camera slightly below chest
+height. 35 mm film look with fine grain, natural colors, high-end editorial menswear photography. It
+must look like a real photograph of a real young man in a real suit with a real porcelain head, not a
+3D render, not a toy.
 
 AVOID
-Corpse, dead, pale skin, ghost, mannequin, stiff pose, gaunt or hollow face, old, middle-aged,
-wrinkles, childlike, baby face, thin lips, cold white,
-grey flat lighting, wig, gold lines on the face, face ornaments, hat, orange clothing, cartoon, 3D
-render, CGI, plastic, visible human skin, logos, text, watermark, extra or deformed fingers.
+Corpse, dead, pale skin, ghost, mannequin, stiff pose, gaunt or hollow face, old, older, middle-aged,
+mature, heavy jaw, wrinkles, nasolabial folds, childlike, baby face, thin lips, cold white porcelain,
+porcelain blending into the background, long hair, voluminous curls, long mullet, wig, gold lines on the
+face, face ornaments, hat, orange clothing, dark background, grey background, colored background,
+cartoon, 3D render, CGI, plastic, visible human skin, logos, text, watermark, extra or deformed fingers.
 ```
 
-**Variante B: das v1-Bild in ChatGPT umbauen.** v1-Bild anhängen und das hier schreiben:
+**Variante B: das v1-Bild umbauen.** v1-Bild anhängen und das hier schreiben:
 
 ```
 Keep the concept of this image (real man's body, porcelain head, black lacquer mustache, eyebrows and
 curly hair) but change the following:
-1. He looks like a corpse. Make him look alive and powerful: warm ivory porcelain instead of cold white.
-   He is in his early-to-mid twenties, a young playboy (not a boy, not childlike): a youthful, healthier,
-   more handsome face with a sharp jawline, high cheekbones, smooth cheeks and full lips with a faint
-   cocky smirk. Young, slim, athletic body. Relaxed pose: one hand in his trouser pocket, weight on the back leg, chin up.
+1. He looks like a corpse and too old. Make him look alive and clearly in his early twenties (about 22):
+   warm ivory porcelain instead of cold white, a youthful, fresh, slim, handsome face with a defined but
+   not heavy jawline, smooth cheeks, no wrinkles or heavy features, full lips with a faint cocky smirk.
+   Slim, lean young body. Relaxed pose: one hand in his trouser pocket, weight on the back leg, chin up.
 2. Remove the gold line and all ornaments from the face completely.
-3. Remove the hat. Show the full curly mullet with a taper fade around the ears, sculpted from the same
-   porcelain and lacquered black, clearly part of the sculpture, not a wig.
-4. Replace the orange suit with a bespoke midnight-navy chalk-pinstripe three-piece suit (peak lapels,
-   waistcoat, high-waisted pleated trousers), pale blue shirt, dark brown silk tie, white pocket square.
+3. Remove the hat. Short black curls with a taper fade around the ears, only slightly longer at the
+   back (just touching the collar): a subtle short mullet, not long, not voluminous. Sculpted from the
+   same porcelain and lacquered black, clearly part of the sculpture, not a wig.
+4. Replace the orange suit with a bespoke, modern, slim midnight-navy chalk-pinstripe three-piece suit
+   (peak lapels, waistcoat, high-waisted pleated trousers), pale blue shirt, dark brown silk tie, white
+   pocket square.
 5. Dark brown polished double-monk shoes.
 6. Replace the sunglasses with Cartier-style rimless sunglasses: brown-to-amber gradient lenses, gold
    hardware, dark buffalo-horn temples.
 7. Replace the white gloves with cognac-brown leather gloves; keep the gold watch and signet ring over
    the gloves.
-8. Dark warm moody background with warm tungsten light and a rim light instead of flat grey.
+8. Bright white seamless studio background with a soft, slightly warm key light, so the ivory porcelain
+   stands out clearly from the white background.
 ```
 
-**Tipp:** Variante A liefert meist das sauberere Ergebnis. Variante B ist gut, wenn du die Gesichtsform aus v1 behalten willst. Wenn er immer noch zu blass wirkt: „Make the porcelain warmer and creamier, and the light warmer.“
+**Korrektur-Sätze:**
+- **Immer noch zu alt:** „Make him look younger, about 22: slimmer, fresher face, softer jawline, smoother features, slimmer body.“
+- **Haare zu lang:** „Make the hair shorter: short curls, the back only just touching the collar.“
+- **Porzellan verschwindet im Weiß:** „Make the porcelain warmer and creamier and add a soft shadow on the face, so it stands out from the white background.“
