@@ -7,7 +7,7 @@ Alle drei Prompts enthalten den aktuellen Stand:
 - **Kleidung:** dunkelblauer Nadelstreifen-Dreiteiler auf Maßniveau, braune Schuhe
 - **Accessoires:** Sonnenbrille im Cartier-Stil, Gold-Uhr mit schwarzem Zifferblatt, Siegelring, cognacbraune Handschuhe
 
-Jeder Prompt ist in sich vollständig und kann direkt in ChatGPT kopiert werden. Optional anhängen: das alte 1.0-Bild (Schnauzerform) und `referenz/frisur_mullet.png` (Frisur).
+Alle drei spielen vor **weißem Studiohintergrund**. Jeder Prompt ist in sich vollständig und kann direkt in ChatGPT kopiert werden. Optional anhängen: das alte 1.0-Bild (Schnauzerform) und `referenz/frisur_mullet.png` (Frisur).
 
 > Die Handschuhe sind eine konzeptübergreifende Signatur („er hinterlässt keine Fingerabdrücke“). Wer sie bei den Mensch-Konzepten nicht will, löscht den Block HANDS bis auf Uhr und Ring.
 
@@ -28,14 +28,15 @@ A character named Estefanio exists only as an engraved banknote portrait. His en
 the classic intaglio line-engraving style of portraits on paper money: fine parallel hatching lines,
 cross-hatching in the shadows, tiny dot stippling, crisp engraved contour lines, all in ONE single deep
 navy ink (#1B2A4A), with the bare paper-white showing through as highlights. This engraved figure sits
-as a full-size person inside a completely real, photorealistic scene. He IS the money.
+as a full-size person inside a real, photorealistic white photo studio. He IS the money.
 
 THE SCENE (real photograph)
-The lobby of a luxury hotel at night: polished marble floor, brass details, warm lamps, dark wood.
-He sits in a real cognac leather armchair, legs crossed, relaxed and in control, holding a phone in his
-right hand and looking at it with a faint smirk. On the side table next to him: a real espresso cup and a
-real closed laptop. Real photographic light, shallow depth of field, a fine 35 mm film grain.
-He casts a real soft shadow on the chair and the floor, so he physically sits in the room.
+A real, bright white photo studio: a seamless pure white backdrop curving into a white floor, soft and
+even studio lighting. He sits in a real cognac leather armchair, legs crossed, relaxed and in control,
+holding a phone in his right hand and looking at it with a faint smirk. Next to the chair stands a small
+real side table with a real espresso cup and a real closed laptop. The armchair, the table and the props
+are photographed realistically, with real light, real reflections and a fine 35 mm film grain.
+He casts a real soft grey shadow on the chair and the white floor, so he physically sits in the room.
 Behind his head, a faint engraved oval guilloche frame floats in the air, like the portrait oval on a
 banknote, in the same navy ink.
 
@@ -62,10 +63,10 @@ THE FIGURE (engraving only, no photographic rendering)
 AVOID
 Colored figure, photorealistic skin, cartoon, comic, anime, pencil sketch, watercolor, blurry lines,
 any real currency, any real banknote design, any country's money, numbers, text, logos, watermark,
-hat, orange, old man, childlike face.
+hat, orange, old man, childlike face, dark background, grey background, colored background, interior room.
 ```
 
-**Szenen-Varianten** (Szene austauschen, Figur gleich lassen): Rückbank eines schwarzen Autos bei Nacht · Gangway eines Privatjets · Küchentisch um 3 Uhr nachts mit Laptop und Paketen · Café am Hafen von Marbella.
+**Szenen-Varianten** (Standard ist jetzt das weiße Studio; für spätere Content-Bilder Szene austauschen, Figur gleich lassen): Rückbank eines schwarzen Autos bei Nacht · Gangway eines Privatjets · Küchentisch um 3 Uhr nachts mit Laptop und Paketen · Café am Hafen von Marbella.
 
 **Bonus: Logo/Merch** (fiktiver „Estefanio-Schein“, kein echtes Zahlungsmittel)
 ```
@@ -82,7 +83,8 @@ numbers, no real currency symbols, no country names.
 ## Konzept 6 – El Buscado (der goldene Zensurbalken)
 
 ```
-Create a photorealistic paparazzi photograph in vertical 2:3 format.
+Create a photorealistic full-body photograph in vertical 2:3 format, taken in a white photo studio in
+the hard-flash style of a paparazzi or press photo.
 
 REFERENCE IMAGES (if attached): the cartoon image is only a reference for the SHAPE of the black
 mustache and eyebrows. The haircut photo is only a reference for the SHAPE of the haircut. Do not copy
@@ -132,23 +134,24 @@ HANDS
 - A gold signet ring with an engraved crest, worn OVER the glove on the right little finger.
 
 SCENE
-Night. He walks out of the revolving door of a luxury hotel towards a waiting black car with an open
-rear door. He holds a phone to his right ear with his gloved hand; his left hand is in his trouser
-pocket. He is not hiding from the cameras; he is completely unbothered. Wet pavement reflects the warm
-golden lights of the hotel entrance; a doorman is blurred in the background.
+A bright white photo studio: a seamless pure white backdrop curving into a white floor, nothing else in
+the frame. He is shown full-body from head to shoes, taking one relaxed step towards the camera. He holds
+a phone to his right ear with his gloved hand; his left hand is in his trouser pocket. He is not hiding
+from the camera; he is completely unbothered.
 
 PHOTOGRAPHY
-A real paparazzi / tabloid photo: harsh direct on-camera flash, a hard shadow behind him, slight motion
-blur in the background lights, high contrast, visible grain, shot at 35 mm from slightly below. Candid,
-real, not posed.
+Hard direct on-camera flash like a paparazzi or press photo: crisp and bright, a hard, clearly defined
+shadow cast onto the white backdrop behind him, high contrast, a slight grain, shot at 35 mm from slightly
+below. Real, candid, not overly posed.
 
 AVOID
 Pixelation anywhere except the eye bar, a black censor bar, blurred face, cartoon, 3D render, CGI,
+dark background, grey background, colored background, street, hotel, night, car,
 plastic or airbrushed skin, old, middle-aged, childlike, baby face, hat, orange clothing, logos, text,
 watermark, extra or deformed fingers.
 ```
 
-**Szenen-Varianten:** Überwachungskamera-Still von oben (Zeitstempel weglassen) · Gerichtssaal-Zeichnung · Flughafen-Terminal mit Rollkoffer und zwei Handys · Polizeifoto-Look vor einer Messlatte (mit Schmunzeln).
+**Szenen-Varianten** (Standard ist jetzt das weiße Studio; für spätere Content-Bilder): nachts vor dem Luxushotel mit wartendem Auto · Überwachungskamera-Still von oben (Zeitstempel weglassen) · Gerichtssaal-Zeichnung · Flughafen-Terminal mit Rollkoffer und zwei Handys · Polizeifoto-Look vor einer Messlatte (mit Schmunzeln).
 
 ---
 
@@ -211,13 +214,15 @@ trouser pocket, right hand holding a phone loosely at his side, chin raised, hea
 left, looking down at the camera.
 
 LIGHT AND PHOTOGRAPHY
-Dark, warm, moody studio with a deep warm-charcoal backdrop. Warm tungsten key light from the front-left,
-a warm rim light from behind, rich contrast, deep soft shadows. 35 mm lens from a low angle (camera at
-knee height) to emphasize his size. 35 mm film look with fine grain, high-end editorial menswear
-photography. It must look like a real photograph, not a 3D render.
+A bright white photo studio: a seamless pure white backdrop curving into a white floor. A soft, large
+key light from the front-left, gentle fill, a soft natural shadow on the floor, crisp contrast on the
+suit fabric. 35 mm lens from a low angle (camera at knee height) to emphasize his size. 35 mm film look
+with fine grain, high-end editorial menswear photography. It must look like a real photograph, not a
+3D render.
 
 AVOID
 Cartoon, 3D render, Pixar style, animation, CGI, bobblehead, big head, chibi, plastic or airbrushed skin,
+dark background, grey background, colored background,
 toy, clown, comedy, grotesque, old, middle-aged, childlike, baby face, hat, orange clothing, logos, text,
 watermark, extra or deformed fingers.
 ```
